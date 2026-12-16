@@ -9,7 +9,7 @@
   "name": "Rushikesh Kushare",
   "role": "Java Backend Developer",
   "stack": ["Spring Boot", "MySQL"],
-  "also": ["Flutter", "Node.js", "Spring AI"],
+  "also": ["Flutter", "Node.js", "TypeScript", "Spring AI"],
   "live_product": "Roamly",
   "status": "open_to_work"
 }
@@ -32,8 +32,8 @@
 | Area | Stack |
 |---|---|
 | **Backend (core)** | Java · Spring Boot · Hibernate / JPA · REST APIs · JWT |
-| **Database** | MySQL · MongoDB · SQL |
-| **Mobile & Web** | Flutter · Node.js · Express.js · HTML · CSS · JavaScript |
+| **Database** | MySQL · MongoDB · PostgreSQL · SQL |
+| **Mobile & Web** | Flutter · Node.js · Express.js · TypeScript · React · C# · ASP.NET Core MVC · Bootstrap · HTML · CSS · JavaScript |
 | **Tools** | Git · GitHub · Maven · Postman · VS Code · IntelliJ IDEA |
 | **Exploring** | Spring AI · AI features inside Java backends |
 
@@ -42,8 +42,8 @@
 | # | Project | What it is | Stack | Links |
 |---|---|---|---|---|
 | 01 | **Roamly** ● LIVE | Travel social & discovery platform — travellers share trips, discover places and connect | Flutter · Node.js · Express · MongoDB · JWT | [Live Demo](https://roamly-backend-58w4.onrender.com/) · [Code](https://github.com/rushi0n/roamly-fresh-server) |
-| 02 | **PlayHub PU** | Campus sports platform — ground booking and match management for students | Java · Spring Boot · MySQL | [Code](https://github.com/rushi0n/PlayHubPUWeb) |
-| 03 | **TicketHub** | Event ticket booking backend with atomic booking — no double-booking, ever | Java · Spring Boot | [Code](https://github.com/rushi0n/tickethub) |
+| 02 | **PlayHub PU** | Campus sports platform — ground booking, tournaments and equipment management for students | ASP.NET Core MVC · C# · Bootstrap | [Code](https://github.com/rushi0n/PlayHubPUWeb) |
+| 03 | **TicketHub** | Full-stack event ticket booking platform — atomic booking, no double-booking ever, 53 tests passing | Node.js · TypeScript · Express · Prisma · PostgreSQL · React | [Code](https://github.com/rushi0n/tickethub) |
 | 04 | **Notification System** | Backend service for managing and delivering user notifications | Java · Spring Boot · MySQL | [Code](https://github.com/rushi0n/Notification_System) |
 | 05 | **Spring AI Chat** | AI chat inside a Spring Boot application | Spring Boot · Spring AI | [Code](https://github.com/rushi0n/SpringAiChat) |
 
