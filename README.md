@@ -44,8 +44,8 @@
 | 01 | **Roamly** ● LIVE | Travel social & discovery platform — travellers share trips, discover places and connect | Flutter · Node.js · Express · MongoDB · JWT | [Live Demo](https://roamly-backend-58w4.onrender.com/) · [Code](https://github.com/rushi0n/roamly-fresh-server) |
 | 02 | **PlayHub PU** | Campus sports platform — ground booking, tournaments and equipment management for students | ASP.NET Core MVC · C# · Bootstrap | [Code](https://github.com/rushi0n/PlayHubPUWeb) |
 | 03 | **TicketHub** | Full-stack event ticket booking platform — atomic booking, no double-booking ever, 53 tests passing | Node.js · TypeScript · Express · Prisma · PostgreSQL · React | [Code](https://github.com/rushi0n/tickethub) |
-| 04 | **Notification System** | Backend service for managing and delivering user notifications | Java · Spring Boot · MySQL | [Code](https://github.com/rushi0n/Notification_System) |
-| 05 | **Spring AI Chat** | AI chat inside a Spring Boot application | Spring Boot · Spring AI | [Code](https://github.com/rushi0n/SpringAiChat) |
+| 04 | **Intelligent Notification Prioritisation** | Co-authored research paper at Parul University, with Niraj Pawar, Vatsal Vyas and Prof. Payal Parekh | Research · AI / ML | Parul University |
+| 05 | **Open-Source Contribution** | `feat(presets): add a java/spring preset` for adorno — PR submitted, in maintainer review | Java / Spring · YAML · Shell Tests | [PR #107](https://github.com/nicolasmondain/adorno/pull/107) |
 
 ## `POST /hire-me`
 
