@@ -1,48 +1,67 @@
-# Hello 
+# Rushikesh Kushare
 
- I’m **Rushikesh Kushare**, a **Computer Science graduate** from India. I have a deep passion for **programming** and enjoy exploring innovative **tech solutions**. Driven by curiosity, I love understanding the **logic behind systems** and continuously improving my skills. My goal is to build **high-performance applications** using **Java**, **Spring Boot**, and **Angular**, while staying productive and consistently learning. I strive to stay ahead by embracing new technologies and contributing meaningfully to the development community.
+`● RUNNING · rushikesh-backend · port 8080 · region vadodara-in`
 
----
+**Java Backend Developer** building production-style backends with Spring Boot, REST APIs and MySQL — and shipping real products, not just tutorials.
 
-### 💻 Tech Stack
+```json
+{
+  "name": "Rushikesh Kushare",
+  "role": "Java Backend Developer",
+  "stack": ["Spring Boot", "MySQL"],
+  "also": ["Flutter", "Node.js", "Spring AI"],
+  "live_product": "Roamly",
+  "status": "open_to_work"
+}
+```
 
-- **Languages**: HTML, CSS, Java, TypeScript
-- **Frameworks**: Spring Boot, Angular
-- **Technologies**: REST APIs, Microservices, Git, SQL, Cloud
-
----
-
-### 🎯 Goals
-
-- Enhance back-end architecture skills
-- Contribute to open-source projects
-- Build scalable, innovative solutions
-
----
-
-### 🔥 Featured Projects
-
-- **FarmFocus**: Smart farming management system (Angular)
-- **Employee Management System**: Employee data management platform (Spring Boot)
-- **EdUTrack**: Student progress tracking (Angular)
+🌐 **Portfolio:** [rushi.is-a.dev](https://rushi.is-a.dev/) — a running-backend themed site with a built-in agent you can ask about me
+📍 Vadodara, Gujarat, India · 🎓 MCA in AI @ Parul University (in progress)
 
 ---
 
-### 📊 GitHub Insights
+## `GET /about`
 
-![Profile Views](https://komarev.com/ghpvc/?username=rushi0n&color=blue)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rushi0n&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rushi0n&layout=compact&theme=radical)
+- 🎓 **MCA in AI**, Parul University — in progress · **BCS**, Savitribai Phule Pune University (2022–2025, CGPI 7.36)
+- 💼 AI Development Intern (Feb–Apr 2026, remote)
+- 🔭 Currently going deep on **Java + AI** — Spring AI, DSA, SQL and backend design patterns
+- 🎯 Open to **Java / Backend Developer** intern & fresher roles — Pune · Ahmedabad · Vadodara · Surat · Remote
+
+## `GET /skills`
+
+| Area | Stack |
+|---|---|
+| **Backend (core)** | Java · Spring Boot · Hibernate / JPA · REST APIs · JWT |
+| **Database** | MySQL · MongoDB · SQL |
+| **Mobile & Web** | Flutter · Node.js · Express.js · HTML · CSS · JavaScript |
+| **Tools** | Git · GitHub · Maven · Postman · VS Code · IntelliJ IDEA |
+| **Exploring** | Spring AI · AI features inside Java backends |
+
+## `GET /work`
+
+| # | Project | What it is | Stack | Links |
+|---|---|---|---|---|
+| 01 | **Roamly** ● LIVE | Travel social & discovery platform — travellers share trips, discover places and connect | Flutter · Node.js · Express · MongoDB · JWT | [Live Demo](https://roamly-backend-58w4.onrender.com/) · [Code](https://github.com/rushi0n/roamly-fresh-server) |
+| 02 | **PlayHub PU** | Campus sports platform — ground booking and match management for students | Java · Spring Boot · MySQL | [Code](https://github.com/rushi0n/PlayHubPUWeb) |
+| 03 | **TicketHub** | Event ticket booking backend with atomic booking — no double-booking, ever | Java · Spring Boot | [Code](https://github.com/rushi0n/tickethub) |
+| 04 | **Notification System** | Backend service for managing and delivering user notifications | Java · Spring Boot · MySQL | [Code](https://github.com/rushi0n/Notification_System) |
+| 05 | **Spring AI Chat** | AI chat inside a Spring Boot application | Spring Boot · Spring AI | [Code](https://github.com/rushi0n/SpringAiChat) |
+
+## `POST /hire-me`
+
+```http
+POST /hire-me HTTP/1.1
+Host: rushi.is-a.dev
+X-GitHub: github.com/rushi0n
+X-LinkedIn: linkedin.com/in/rushikesh-kushare-781375312
+
+{ "role": "Java Backend Developer", "status": "open_to_work" }
+```
+
+- 📧 **Email:** [rushikushare99@gmail.com](mailto:rushikushare99@gmail.com)
+- 💼 **LinkedIn:** [rushikesh-kushare-781375312](https://www.linkedin.com/in/rushikesh-kushare-781375312/)
+- 🌐 **Portfolio:** [rushi.is-a.dev](https://rushi.is-a.dev/)
 
 ---
 
-### 📫 Let's Connect
-
-- [LinkedIn](https://www.linkedin.com/in/rushikesh-kushare-781375312)
-- [Website](http://rushi.is-a.dev)
-
----
-
-### 💬 Contributions & Activity
-
-- **Open-Source Contributor**: Actively engaging in open-source projects to collaborate and learn with the global developer community.
+`status: ● RUNNING · thanks for visiting — try asking rishi-agent about me on my portfolio`
